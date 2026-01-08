@@ -15,7 +15,7 @@ Tog'irlanagn bo'limlar
 % == Tog'irlanganlik darajasi (taxminiy)
 
 1. Zayafka 100% ishlaydi
-2. Xabar yuborish 39% ishlaydi (To'liq xabar yuborish kodini @ITACHI_UCHIHA_SONO_SHARINGAN dan xarid qilishingiz mumkun)
+2. Xabar yuborish 39% ishlaydi (To'liq xabar yuborish kodini  dan xarid qilishingiz mumkun)
 3. Post yuborish (Xoxlagancha kanalga 1 vaqtda) --> 100%
 4. Majburiy obunaga Ijtimoi tarmoq ulash (Instagram va YouTube (faqat 2 ta)) --> 100%
 5. Kontent cheklash yoki ulashish admin panel orqali --> 100%
@@ -29,7 +29,7 @@ Tog'irlanagn bo'limlar
 
 */
 
-$bot_token = "8551657001:AAEFBkGrkDgpeW-U-Vvl_XBqfz4uCdTSf3M"; // bot token
+$bot_token = "8434720014:AAEKGX_pkVbCF1ZyuNMqF1uLeCCWtjI_0mQ"; // bot token
 
 define('API_KEY',$bot_token);
 $obito_us = "7179662037"; // admin_id
@@ -3397,5 +3397,6 @@ bot('sendMessage',[
 ]);
 }
 }
+
 
 //<---- @obito_us ---->//
